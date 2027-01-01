@@ -8,6 +8,9 @@ Educational cryptography demos including Caesar cipher, XOR stream cipher, and a
 - **Category:** University-grade mini systems project
 - **Language:** Python 3
 
+## GitHub repository
+https://github.com/bs21082010/bs21082010-10-encryption
+
 ## Repository structure
 - Source code: `crypto_demo.py`
 - `run.sh` / `test.sh` — executable entrypoints
