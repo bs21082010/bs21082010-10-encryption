@@ -12,12 +12,13 @@ Design and implement a minimal but working **encryption toolkit** to demonstrate
 Educational cryptography demos including Caesar cipher, XOR stream cipher, and a Feistel block cipher.
 
 ### Key components
-- Main implementation: `crypto_demo.py`
-- Test harness: `tests/test_smoke.py` (subprocess-based, black-box)
+- Main implementation: `Program.cs` (C# / .NET 10, BCL only)
+- Project file: `Project.csproj`
+- Test harness: `tests/test_smoke.sh` (subprocess-based, black-box)
 - Executable entrypoints: `run.sh`, `test.sh`, `Makefile`
 
 ## 4. Implementation details
-- Language/runtime: Python 3 (standard library)
+- Language/runtime: C# on .NET 10 (standard library / BCL only)
 - Approach: small, readable, dependency-light implementation suitable for coursework demonstration.
 - Deterministic demo output included for verification.
 
